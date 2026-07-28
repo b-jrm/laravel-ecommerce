@@ -1,0 +1,1 @@
+<small {{ $attributes->merge(['class' => 'ml-1 text-[15px] text-red-400']) }}>*</small>

@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* @ import 'swiper/css/bundle'; */
+
+.scroll-hidden::-webkit-scrollbar {
+    width: 8px;     /* Tamaño del scroll en vertical */
+    height: 8px;    /* Tamaño del scroll en horizontal */
+    display: none;  /* Ocultar scroll */
+}
+
+/* Ponemos un color de fondo y redondeamos las esquinas del thumb */
+.scroll-hidden::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+/* Cambiamos el fondo y agregamos una sombra cuando esté en hover */
+.scroll-hidden::-webkit-scrollbar-thumb:hover {
+    background: #b3b3b3;
+    box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.2);
+}
+
+/* Cambiamos el fondo cuando esté en active */
+.scroll-hidden::-webkit-scrollbar-thumb:active {
+    background-color: #999999;
+}
+
+/* Thin Scroll */
+.scroll-left { direction: rtl; }
+.scroll-right { direction: ltr; }
+
+.scroll-thin::-webkit-scrollbar {
+    width: 5px;     /* Tamaño del scroll en vertical */
+    height: 5px;    /* Tamaño del scroll en horizontal */
+}
+
+/* Ponemos un color de fondo y redondeamos las esquinas del thumb */
+.scroll-thin::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+/* Cambiamos el fondo y agregamos una sombra cuando esté en hover */
+.scroll-thin::-webkit-scrollbar-thumb:hover {
+    background: #b3b3b3;
+    box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.2);
+}
+
+/* Cambiamos el fondo cuando esté en active */
+.scroll-thin::-webkit-scrollbar-thumb:active {
+    background-color: #999999;
+}
+
+
+/*
+|-----------------------------------
+|   TOOLTIP STYLE
+|-----------------------------------
+*/
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.tooltip .toolicon{
+    display: inline;
+    color: rgba(204,51,0, 0.65);
+}
+
+.tooltip .tooltext {
+    visibility: hidden;
+    width: auto;
+    min-width: 200px;
+    max-width: 400px;
+    background-color: rgba(204,51,0, 0.8);
+    color: white;
+    font-size: 13px;
+    font-weight: 100;
+    text-align: justify;
+    padding: 8px;
+    position: absolute;
+    z-index: 1000;
+    top: 125%;
+    left: auto;
+    margin-left: -60px;
+    opacity: 0;
+    transition: all 0.3s;
+    line-height: 20px;
+    border-radius: 2px;
+    border: 1px solid rgba(204,51,0, 1);;
+}
+
+.tooltip:hover .tooltext {
+    visibility: visible;
+    opacity: 1;
+}

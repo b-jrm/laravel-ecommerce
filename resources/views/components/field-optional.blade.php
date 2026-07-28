@@ -1,0 +1,1 @@
+<small {{ $attributes->merge(['class' => 'ml-1 text-[13px] text-green-400']) }}>({{ __('Optional') }})</small>
